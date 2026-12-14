@@ -22,6 +22,7 @@ network:
   allowed:
     - github.com
     - github.blog
+    - awesome-copilot.github.com
 engine:
   id: copilot
   copilot-sdk: true
@@ -38,11 +39,14 @@ Fetch and review these official sources:
 
 - GitHub Blog: https://github.blog/latest/
 - GitHub Changelog: https://github.blog/changelog/
+- Awesome Copilot workflows: https://awesome-copilot.github.com/workflows/
 
 Choose only new, relevant updates that help readers learn GitHub faster. Update
 `site/content/github-info.md` with concise, practical summaries. Identify the
-source for each update with a link to the relevant Blog or Changelog item. Do
-not add unsupported claims or duplicate existing content.
+source for each update with a link to the relevant Blog, Changelog, or Awesome
+Copilot item. Use relevant Awesome Copilot workflows as inspiration for
+practical GitHub guidance. Do not add unsupported claims or duplicate existing
+content.
 
 When there is a meaningful update, create a draft pull request for Mona to
 review. Use a title that mentions Mona or GitHub Info, and rely on
