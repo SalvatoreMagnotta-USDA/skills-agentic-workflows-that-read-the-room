@@ -74,4 +74,13 @@ For general workflow authoring, load
 [github-agentic-workflows.md](https://raw.githubusercontent.com/github/gh-aw/main/.github/aw/github-agentic-workflows.md).
 Load linked specifications only when the selected prompt requires them.
 
+## Important Notes
+
+When creating or editing agentic workflow files, do not compile them. Only create or update the markdown workflow file.
+Ensure that all referenced specifications and resources are correctly linked and accessible.
+Avoid making assumptions about the environment or available tools; always verify before usage.
+Maintain clear and concise documentation within the workflow files to facilitate understanding and collaboration.
+Regularly review and update workflow files to ensure they remain accurate and relevant.
+Ensure that sensitive information, such as secrets and credentials, is handled securely and not exposed in workflow files.
+
 <!-- instruction-prefix-end -->
